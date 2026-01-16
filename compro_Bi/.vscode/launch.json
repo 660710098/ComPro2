@@ -1,0 +1,336 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ProductShipping2",
+            "request": "launch",
+            "mainClass": "ProductShipping2.ProductShipping2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ProductShipping1",
+            "request": "launch",
+            "mainClass": "ProductShipping1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "PiggyHouse2",
+            "request": "launch",
+            "mainClass": "Bus.pig.PiggyHouse2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Bucompa2",
+            "request": "launch",
+            "mainClass": "Bus.Bucompa2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "PiggyHouse2",
+            "request": "launch",
+            "mainClass": "PiggyHouse2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "GasStations",
+            "request": "launch",
+            "mainClass": "GasStations",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "BuCompa1",
+            "request": "launch",
+            "mainClass": "BuCompa1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "TaoKling",
+            "request": "launch",
+            "mainClass": "TaoKling",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Ethanol1",
+            "request": "launch",
+            "mainClass": "Ethanol1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "PiggyHouse1",
+            "request": "launch",
+            "mainClass": "PiggyHouse1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CookiePlan2",
+            "request": "launch",
+            "mainClass": "CookiePlan2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CookiePlan",
+            "request": "launch",
+            "mainClass": "CookiePlan",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "MindBurger1",
+            "request": "launch",
+            "mainClass": "MindBurger1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Department1",
+            "request": "launch",
+            "mainClass": "Department1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "SuReG",
+            "request": "launch",
+            "mainClass": "SuReG",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "StrCut",
+            "request": "launch",
+            "mainClass": "StrCut",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ChrWatc2",
+            "request": "launch",
+            "mainClass": "ChrWatc2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Account1",
+            "request": "launch",
+            "mainClass": "Account1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Account2",
+            "request": "launch",
+            "mainClass": "Account2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Account3",
+            "request": "launch",
+            "mainClass": "Account3",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "AgeRepo",
+            "request": "launch",
+            "mainClass": "AgeRepo",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "AucTion1",
+            "request": "launch",
+            "mainClass": "AucTion1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "AucTion2",
+            "request": "launch",
+            "mainClass": "AucTion2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Car2",
+            "request": "launch",
+            "mainClass": "Car2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Car3",
+            "request": "launch",
+            "mainClass": "Car3",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ChaCo",
+            "request": "launch",
+            "mainClass": "ChaCo",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ChaCo2",
+            "request": "launch",
+            "mainClass": "ChaCo2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ChrWatc1",
+            "request": "launch",
+            "mainClass": "ChrWatc1",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CutAnHi3",
+            "request": "launch",
+            "mainClass": "CutAnHi3",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CutAnHiQ2",
+            "request": "launch",
+            "mainClass": "CutAnHiQ2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CutAnHiTest",
+            "request": "launch",
+            "mainClass": "CutAnHiTest",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "CutAndHide2",
+            "request": "launch",
+            "mainClass": "CutAndHide2",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "DividStr",
+            "request": "launch",
+            "mainClass": "DividStr",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "HOwToBE",
+            "request": "launch",
+            "mainClass": "HOwToBE",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "InToCh",
+            "request": "launch",
+            "mainClass": "InToCh",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Ladigi",
+            "request": "launch",
+            "mainClass": "Ladigi",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "NoDiZe",
+            "request": "launch",
+            "mainClass": "NoDiZe",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "NumMixer",
+            "request": "launch",
+            "mainClass": "NumMixer",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "OddvsEven",
+            "request": "launch",
+            "mainClass": "OddvsEven",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "OpeSel",
+            "request": "launch",
+            "mainClass": "OpeSel",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Re3vans",
+            "request": "launch",
+            "mainClass": "Re3vans",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "Sedi",
+            "request": "launch",
+            "mainClass": "Sedi",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "ThVoiSU",
+            "request": "launch",
+            "mainClass": "ThVoiSU",
+            "projectName": "compro_Bi_e4bc9d19"
+        },
+        {
+            "type": "java",
+            "name": "test",
+            "request": "launch",
+            "mainClass": "test",
+            "projectName": "compro_Bi_e4bc9d19"
+        }
+    ]
+}
